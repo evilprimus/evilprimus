@@ -1,0 +1,135 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+}
+
+.app-header {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.hour-display {
+  color: var(--text-muted, #888);
+}
+
+.panel {
+  border: 1px solid var(--border, #444);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.time-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.time-controls input {
+  width: 64px;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.patients-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.patient-card {
+  border: 1px solid var(--border, #444);
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.patient-card--dead {
+  opacity: 0.6;
+}
+
+.patient-card__header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.capacity-badge {
+  margin-left: auto;
+  font-weight: 600;
+}
+
+.dead-banner {
+  color: #c33;
+  font-weight: 700;
+}
+
+.muted {
+  color: var(--text-muted, #888);
+}
+
+.active-case {
+  border-top: 1px dashed var(--border, #444);
+  padding-top: 8px;
+  margin-top: 8px;
+}
+
+.symptoms {
+  margin-bottom: 8px;
+}
+
+.treat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--accent, #4aa3ff);
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.inventory-section {
+  margin-bottom: 10px;
+}
+
+.inventory-row {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.log-panel {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.log-hour {
+  color: var(--text-muted, #888);
+}
+
+@media (max-width: 800px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
